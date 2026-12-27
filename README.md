@@ -9,9 +9,8 @@ expose a public HTTPS endpoint directly.
 
 ## How it works
 
-- Accepts `POST` requests only (anything else returns 405)
-- Expects the path to start with `/bot<BOT_TOKEN>` — requests without the right token get 404
-- Streams the request body to Telegram and returns its response as-is
+
+Bridging automated alerts and chat streams across Telegram channels becomes straightforward with tg-relay, a lightweight forwarding daemon built for rapid shell-based deployment. Operators bind bot tokens and destination identifiers through simple environment variables, route incoming webhook payloads or cross-group messages according to flexible mapping rules, and maintain steady background delivery through built-in retry handling across unstable network links.
 
 ## Quick start
 
