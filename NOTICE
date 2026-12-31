@@ -1,0 +1,9 @@
+# NOTICE
+
+This repository is an adapted work.
+
+- Upstream: https://github.com/JQ-Networks/UnifiedMessageRelay (MIT License)
+- Changes: renamed project identifiers / python package to tg-relay / tg_relay, replaced author /
+  repository / telegram links with yyexee/tg-relay and its landing page, rewrote README,
+  added the docs landing page, removed upstream CI metadata.
+- Upstream LICENSE is retained.
